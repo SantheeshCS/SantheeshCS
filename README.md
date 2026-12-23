@@ -1,102 +1,33 @@
-# Hi there 👋 I'm Santheesh P M
+# Hi, I’m Santheesh P M 👋
 
-### 🚀 Computer Science & Engineering (Cyber Security) Student
-### 🤖 AI Developer | 🧠 Machine Learning
+**Software developer · Full-stack applications and machine learning**
 
-<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+I study Computer Science and Engineering (Cyber Security) at Karpagam College of Engineering. I build tools that help people assess job postings, create resumes and compare materials.
 
-- 🎓 Studying at Karpagam College of Engineering
-- 🔭 Currently working on AI-powered applications and Full Stack Projects
-- 🌱 Learning Machine Learning, Deep Learning, System Design & Cloud Computing
-- 👨‍💻 App Development Co-Lead at GDG KCE
-- 💡 Passionate about AI, Machine learning, Web Development & Mobile Apps
-- 🏆 Hackathon Participant and Competitive Programmer
-- ⚡ Fun Fact: I love building real-world software solutions
+[Portfolio](https://santheesh-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/santheesh-p-m-91bb90288/) · [LeetCode](https://leetcode.com/u/santheesh_01/)
 
----
+## Featured projects
 
-## 🌐 Connect With Me
+| Project | What you can do | Built with |
+| --- | --- | --- |
+| [Fake Job Detection](https://github.com/SantheeshCS/Fake-Job) | Check a job posting for scam indicators and see what raised its risk score. | Python, Flask, XGBoost |
+| [Klat-It](https://github.com/SantheeshCS/Klat-It) | Chat in real time, see who’s typing and revisit messages by room. | React, Socket.IO, MongoDB |
+| [AI Resume Builder](https://github.com/SantheeshCS/AI-Resume-Builder) | Draft a professional summary, refine experience bullets and preview a resume. | Django, MySQL, Groq |
+| [MaterialSelect AI](https://github.com/SantheeshCS/MaterialAi) | Compare materials for different temperatures, pressures and environments. | FastAPI, scikit-learn |
+| [My Notes](https://github.com/SantheeshCS/notes_app) | Organize notes by category and search within them. | Flutter, Dart |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santheesh-p-m-91bb90288/)
+## What I’m learning
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SantheeshCS)
+During [Hexaware training](https://github.com/SantheeshCS/Hexaware-SantheeshPM-MatchArena), I’m practising Python, SQL Server, MongoDB and Agile planning. My Match Arena case study brings these topics together. I also keep [SQL practice scripts](https://github.com/SantheeshCS/HexawarePythonTraining/tree/main/SQL) for exercises on joins, views and transactions.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://santheesh-portfolio.web.app/)
+## Highlights
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/santheesh_01/)
+- Won a ₹10,000 special prize at Impairathon 2024 for a team software project.
+- Built Code-Chat, a Chrome extension for coding assistance, with my team at the three-day AlgoZenith hackathon.
+- Served as App Development Co-Lead at GDG KCE.
 
----
+## Tools I use
 
-## 💻 Tech Stack
-
-### Programming Languages
-
-<img height="65" src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,dart" />
-
-### Frontend Development
-
-<img height="65" src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
-
-### Backend Development
-
-<img height="65" src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase" />
-
-### Mobile App Development
-
-<img height="65" src="https://skillicons.dev/icons?i=flutter,firebase" />
-
-### AI / Machine Learning
-
-<p align="left">
-  <img height="65" src="https://skillicons.dev/icons?i=python" />
-  &nbsp;
-  <img height="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
-  &nbsp;
-  <img height="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
-  &nbsp;
-  <img height="65" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" />
-</p>
-  
-### Tools & Platforms
-
-<img height="65" src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman" />
-
----
-
-## 🏆 Achievements
-
-- App Development Co-Lead at GDG KCE
-- Solved problems on LeetCode, CodeChef and GeeksforGeeks
-- Participated in 3-Day National Hackathon
-- Built AI-powered productivity tools
-- Developed Full Stack and Mobile Applications
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=SantheeshCS&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=SantheeshCS&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SantheeshCS&layout=compact&theme=tokyonight)
-
----
-
-## 📈 GitHub Activity Graph
-
-[![Santheesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SantheeshCS&theme=tokyo-night)](https://github.com/SantheeshCS)
-
----
-
-## 🧠 Competitive Programming
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/santheesh_01?theme=dark&font=Noto%20Sans%20Brahmi)
-
----
-
-### 👀 Profile Views
-
-![](https://komarev.com/ghpvc/?username=SantheeshCS&color=blue)
-
-### ⭐ "Code. Learn. Build. Repeat."
+- **Languages** — Python, Java, JavaScript, Dart, C and C++
+- **Web and mobile** — React, Node.js, Express, Django, Flask, FastAPI and Flutter
+- **Data and ML** — MySQL, SQL Server, MongoDB, Firebase, pandas and scikit-learn
